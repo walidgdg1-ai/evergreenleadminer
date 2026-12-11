@@ -2706,8 +2706,8 @@
       "verification_status": "UNCERTAIN"
     },
     "hub:16008595": {
-      "certificate_digest": "d01cef206bf3b8033144025de695810148e33c54d5d5ec234d5020229badfca5",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "443290063090e4b6d114d63b03a4cc73ea74ecc8a9f65a4dbbe2077d57f0a4a6",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
       "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
@@ -5753,8 +5753,8 @@
       "verification_status": "UNCERTAIN"
     },
     "hub:16022535": {
-      "certificate_digest": "6b579b26a6ddb3d5faf34ab7b6e38d1a186b35ec57036bfb99e26981946f8126",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "a382207896af67fdb56c376eecbdfe948dd6e52173b05ca260f07e24a70f0b98",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
       "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
@@ -7104,8 +7104,8 @@
       "verification_status": "MEDIUM"
     },
     "hub:16028352": {
-      "certificate_digest": "406bd1383e81040df902455c645e7baca31a8d05e170da3251ba53566be51fe0",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "2491e2ea7fc0ed30c7e630f9f31fdcb048776bbb0b471cd7343672bd35ec428c",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
       "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
@@ -9178,8 +9178,8 @@
       "verification_status": "MEDIUM"
     },
     "hub:16036610": {
-      "certificate_digest": "1d686bf19cffa26ca41b403a0b1da78931f2df6fbd26d5dac52300e2b09eeeea",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "5f29173e28cd82bfe3ded0e0ec1e1a7c2782b1cd26c9461caad6f3a1573ac454",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
       "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
@@ -11978,11 +11978,11 @@
       "verification_status": "UNCERTAIN"
     },
     "hub:16044104": {
-      "certificate_digest": "472895f258a51041ad65a219df223131b3448d1da082f1ae86001025d81c5dfe",
-      "last_verified": "2026-12-11T19:37:08+00:00",
-      "outcome": "REVIEW",
+      "certificate_digest": null,
+      "last_verified": "2026-12-11T20:16:41+00:00",
+      "outcome": "UNCERTAIN",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -11991,7 +11991,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-08-19T074547Z_32220929892-1.jsonl",
       "source_fingerprint": "7b35d380cfc3815eef28f3d283ca462b3e267212d6e8f513f3df4ef75ce44a03",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "hub:16044107": {
@@ -13923,8 +13923,8 @@
       "verification_status": "UNCERTAIN"
     },
     "hub:16050546": {
-      "certificate_digest": "35989b3c811124ecb860d56d2a8847f254a83b67a3ec05dc74d88891856570d1",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "8791440287a1429845cbd14654d27eaa1dd0dee5c07573ea18d28ac9974f4ff1",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
       "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
@@ -17450,8 +17450,8 @@
       "verification_status": "MEDIUM"
     },
     "hub:16060168": {
-      "certificate_digest": "ad498cf00e1fe11bdbbe67f6e7470039ef7c123271eecc6ed32e97202012e12b",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "786b119c0f7c966e5448363a5537411fb302a18d82c79f988966cc909625c60b",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
       "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
@@ -19415,11 +19415,11 @@
       "verification_status": "MEDIUM"
     },
     "hub:16062828": {
-      "certificate_digest": "a324c95217d7a91a51f50394dd9a681bf22fca4cb23e325b787bb8e359ccd952",
-      "last_verified": "2026-12-11T19:37:08+00:00",
-      "outcome": "REVIEW",
+      "certificate_digest": null,
+      "last_verified": "2026-12-11T20:16:41+00:00",
+      "outcome": "UNCERTAIN",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -19428,7 +19428,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-08-18T183519Z_32166146427-1.jsonl",
       "source_fingerprint": "56c1bd1c5fe8da7c9d31615660e19660412ffd9681630e15b7fbe77797271ac0",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "hub:16062830": {
@@ -23134,8 +23134,8 @@
       "verification_status": "UNCERTAIN"
     },
     "hub:16068034": {
-      "certificate_digest": "1e9d51cf2b3ef953e6b2d6e47630b72360cded22b97cfbe7f38e9b27aa5ed3eb",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "f50d6fb4fd2220cc270be1a0222e9b871d884bedd88c1f068640e69388dc6efd",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
       "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
@@ -26693,11 +26693,11 @@
       "verification_status": "UNCERTAIN"
     },
     "hub:16071045": {
-      "certificate_digest": "1e0c999808e15970c0d23cc3586bc787ad57e718da7197995d6d8aa23a073e71",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "13d9f4abca7678f6df38fcde12e99a1b5a0c98772b56f99c176ddedfd3b48293",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -26706,7 +26706,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-09-05T050730Z_33945223687-1.jsonl",
       "source_fingerprint": "02134d3b40bac063d9fa21e8ac6296414d6fe0ccc878aefa3ddef32620d6ef46",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "hub:16071051": {
@@ -29781,11 +29781,11 @@
       "verification_status": "UNCERTAIN"
     },
     "hub:16073715": {
-      "certificate_digest": "0c118693d9a9255176fa0adeee7e753f220818a8df7a2a1c9027ff9a063a6d09",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "a4f1aef2a1290b07ff71477e4387c45ac3331fc64ca025e8b7eeb1b6465848d6",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -29794,7 +29794,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-08-19T074547Z_32220929892-1.jsonl",
       "source_fingerprint": "f7f0ce717fe2e7f7feec492b24896c0bbfe99c1443d1e9f72c95592974ffbfa6",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "hub:16073716": {
@@ -31242,11 +31242,11 @@
       "verification_status": "MEDIUM"
     },
     "hub:20250113323": {
-      "certificate_digest": "bbeb5499eb440a9d8a9c009df69b875b40ea7f9263590f5c5254c489ca212de6",
-      "last_verified": "2026-12-11T19:37:08+00:00",
-      "outcome": "REVIEW",
+      "certificate_digest": null,
+      "last_verified": "2026-12-11T20:16:41+00:00",
+      "outcome": "UNCERTAIN",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -31255,7 +31255,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-09-03T070238Z_33720845255-1.jsonl",
       "source_fingerprint": "c3e3790d347ae48151e1cdb6860ffc8309b11ba03c4e20065321b9067a7ce3b6",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "hub:20250113757": {
@@ -31633,11 +31633,11 @@
       "verification_status": "UNCERTAIN"
     },
     "hub:202505234228": {
-      "certificate_digest": "fb48d2146da50c115a59bd2ae8a724464838772aa1454920ecfa19c4eccbb171",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "b308cda10729473a5c38b63d28c2799da5a911fd037f1474a1caf54fa476078f",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS2",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -31646,7 +31646,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-09-07T100735Z_34107552094-1.jsonl",
       "source_fingerprint": "6539f057175411a6133d11a3fe1b8ff2218b868df72ab195d08931aa11fd98de",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "hub:20250526211": {
@@ -31667,8 +31667,8 @@
       "verification_status": "MEDIUM"
     },
     "hub:202505288126": {
-      "certificate_digest": "9ee2b4e38ac6fa47d4fad74701eb7afdbc3a9f98f31ff0e9607a85403df6b385",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "64fcb07996f17f507b617b96acd5d3bc43d4ea74df28621c3944d582e721506a",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
       "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
@@ -33907,11 +33907,11 @@
       "verification_status": "UNCERTAIN"
     },
     "hub:9000381": {
-      "certificate_digest": "be151f350cf519d58836cc682c062deb22a527d28496c3fd58605ef02060e1d1",
-      "last_verified": "2026-12-11T19:37:08+00:00",
-      "outcome": "REVIEW",
+      "certificate_digest": null,
+      "last_verified": "2026-12-11T20:16:41+00:00",
+      "outcome": "UNCERTAIN",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -33920,7 +33920,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-08-18T144251Z_32143924749-1.jsonl",
       "source_fingerprint": "0c763d628f16651f884e03c25406dbfcf29172e2254aba675d80604a6ef9b3b7",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "hub:9000398": {
@@ -38847,11 +38847,11 @@
       "verification_status": "UNCERTAIN"
     },
     "overture:18996088-bd78-4d1f-8373-e6b279f4b314": {
-      "certificate_digest": "b673622caf80424c28f984ccbe5dcfaf4563212bc13b260958c1a048c02659e6",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "1900cdc1d7cc9291553ff661aa6685ab622df71289b8b745e588fe454b2056c2",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -38860,7 +38860,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-08-17T114217Z_32021367211-1.jsonl",
       "source_fingerprint": "dd6e93c6dc152ce4d8cb3303be7b416efb4f76922bcfb2908034dde6e3653c00",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "overture:189eb079-7923-400d-b3fb-1fb71d7ef72a": {
@@ -41877,8 +41877,8 @@
       "verification_status": "UNCERTAIN"
     },
     "overture:28bca5a8-0da3-4dfa-9163-76b4a35380a0": {
-      "certificate_digest": "7fd58cd1c00db97bc9300dc6582052e08682918f75ab8a451f41eb9fee51a762",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "222fc3dba4b4f0aab990f355b481c2f6bc60fc9b4d9d63f017a49cd774fbcfa6",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
       "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
@@ -42989,8 +42989,8 @@
       "verification_status": "UNCERTAIN"
     },
     "overture:2dfa9d34-4cc8-4054-9b9c-3371d3af611e": {
-      "certificate_digest": "dcbe36e518fd86064a7e58d2037460475f36f320c51127ea9a519aad19272511",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "c259587fd95f894cc830bf64895fba2da87b5425d8967bb4f3fc1d5fbcbb7f9b",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
       "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
@@ -49904,8 +49904,8 @@
       "verification_status": "UNCERTAIN"
     },
     "overture:4fe61a57-fc69-41f5-89e5-ca351f42991d": {
-      "certificate_digest": "8f0dd1202c5cccf51e247f0f4315f61164c65447fcf982bc9435d42878d27d8e",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "4f5f257e547632cb6e4377a90bd628787dac26cf6a2591ff8c542ddd15d96474",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
       "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
@@ -51260,11 +51260,11 @@
       "verification_status": "UNCERTAIN"
     },
     "overture:56379211-c33a-45da-9953-4b8e719ab463": {
-      "certificate_digest": "2c2807d032e0394eec64ec2506cfa9a37a776f749751a55716ed1000ee96df77",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "d0ad7616a8f9c4a27107af4d5bd34650461b415b9e0d3beb9a27acd84a884094",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -51273,7 +51273,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-08-17T100404Z_32017509623-1.jsonl",
       "source_fingerprint": "c689da0b868f9900634dd81c33ae18826ea0b74c9ecb750aa1b26ba461683ab1",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "overture:56a20b3f-a28a-4b21-979a-252419ab3a96": {
@@ -58282,11 +58282,11 @@
       "verification_status": "UNCERTAIN"
     },
     "overture:76c61294-feec-4091-aec0-760dff9bc51f": {
-      "certificate_digest": "614ef9cfb00ee19776aab093960e759253e95523d1e1a53545cc1ae3d8776883",
-      "last_verified": "2026-12-11T19:37:08+00:00",
-      "outcome": "REVIEW",
+      "certificate_digest": "",
+      "last_verified": "2026-12-11T20:16:41+00:00",
+      "outcome": "UNCERTAIN",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -58295,7 +58295,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-08-18T144251Z_32143924749-1.jsonl",
       "source_fingerprint": "c849411152c9bcc2425f89d10ee4f1c79a38f9efb7321c1726996823ffb71312",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "overture:76c7c14c-dbef-406a-98d2-b8c44b82dbbe": {
@@ -65184,11 +65184,11 @@
       "verification_status": "MEDIUM"
     },
     "overture:951b7ed9-3d11-404e-aee2-5c76f03bb04d": {
-      "certificate_digest": "a6a0e2178fdf9a7434e7fa7a5d4d4d0f444c1ca5e401d1598a7602c5e2991b76",
-      "last_verified": "2026-12-11T19:37:08+00:00",
-      "outcome": "REVIEW",
+      "certificate_digest": "",
+      "last_verified": "2026-12-11T20:16:41+00:00",
+      "outcome": "UNCERTAIN",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -65197,7 +65197,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-09-10T112303Z_34465010026-1.jsonl",
       "source_fingerprint": "a575643e84e7514a6f11c405751546e77445117f0fdddb40e71dd28870212b66",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "overture:952bc008-5162-44b5-bee0-7e32fd38a009": {
@@ -66456,11 +66456,11 @@
       "verification_status": "UNCERTAIN"
     },
     "overture:9ae736c9-63cc-475a-9021-42d3717942a3": {
-      "certificate_digest": "c14ea2d322f3b9026651e96db53bdea47f18b59bef5b95aecf7f0420422828fd",
-      "last_verified": "2026-12-11T19:37:08+00:00",
-      "outcome": "REVIEW",
+      "certificate_digest": "",
+      "last_verified": "2026-12-11T20:16:41+00:00",
+      "outcome": "UNCERTAIN",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -66469,7 +66469,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-08-19T063911Z_32220161805-1.jsonl",
       "source_fingerprint": "27bed1b33e43ca63a68a755e7cf7aacd75386ba3879b3efe26eaaecb602e5792",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "overture:9ae861e2-faa3-4713-9236-7859a4aa0a59": {
@@ -71501,11 +71501,11 @@
       "verification_status": "HIGH"
     },
     "overture:b185f079-e01d-4723-ab78-07d75aed8120": {
-      "certificate_digest": "f9c18f98922701a87c91f6db790713e771be7e9901c471c9f39c00227b3e8029",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "fa218b67efb3aa82741c9542219aa4ce55f30ae4904d3819d5c5dc3faf01dd31",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -71514,7 +71514,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-08-17T134005Z_32027870757-1.jsonl",
       "source_fingerprint": "74bf138832495927abeb600f152e3a7e3510e2a7d8cd6918d39bdc915ce7fad5",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "overture:b1a0b879-b735-4244-9446-6ede1fb4005f": {
@@ -82828,11 +82828,11 @@
       "verification_status": "UNCERTAIN"
     },
     "overture:e4ee681e-2e9a-4064-bcfd-6dc1443e8488": {
-      "certificate_digest": "b2cabac0e8657bdbe56d653fbe5f4e0a91be34556069f4b3aae9858a026ec131",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": null,
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
-      "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
+      "reason": "FALLBACK_SEARCH_SURVIVED_REQUIRES_STRICT_RETRY",
       "run_quarantine_id": null,
       "run_quarantine_status": null,
       "scope_reason": "NO_DETERMINISTIC_SCOPE_BLOCK",
@@ -82841,7 +82841,7 @@
       "semantic_resolution_route": "",
       "source_batch": "gpt/gws_review/2026-08-17T003507Z_31980193562-1.jsonl",
       "source_fingerprint": "1ede1904ad079424b4212028a4b2693b3826e85c7e620e608355c8aad88144f7",
-      "verification_provider": "openserp_ci_ownership_safe",
+      "verification_provider": "fallback_search_fabric",
       "verification_status": "ERROR_RETRYABLE"
     },
     "overture:e52a9040-4d8b-4d48-9dee-8976068e4e35": {
@@ -87153,8 +87153,8 @@
       "verification_status": "UNCERTAIN"
     },
     "overture:f7ae0aec-9d8a-4826-bb71-4daea384a7a3": {
-      "certificate_digest": "b5b5eb970354ef66d5afd4effa8e1dfdea6a739093ed60885ed48e4f5b7089e5",
-      "last_verified": "2026-12-11T19:37:08+00:00",
+      "certificate_digest": "da4607d7b5947e42f3447f87a328cd8821ea034ea83e8ea7f752ec75a79f7b67",
+      "last_verified": "2026-12-11T20:16:41+00:00",
       "outcome": "REVIEW",
       "owned_website": "",
       "reason": "SEARCH_COVERAGE_INSUFFICIENT_PASS1",
