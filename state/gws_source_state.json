@@ -3,18 +3,18 @@
   "sources": {
     "hub_brussels": {
       "api_total": 6880,
-      "last_changed": "2026-12-24T16:58:47+00:00",
-      "last_seen": "2026-12-24T22:41:08+00:00",
+      "last_changed": "2026-12-24T23:23:45+00:00",
+      "last_seen": "2026-12-24T23:23:45+00:00",
       "materialized": 6880,
-      "persisted_snapshot": "data/gws/source/hub_brussels_20261224T165846Z_2b28469b18f3.jsonl.gz",
-      "sha256": "2b28469b18f375eb998aee642f04d3e4f991d4fa97619958ac19e7f91e19a55d"
+      "persisted_snapshot": "data/gws/source/hub_brussels_20261224T232345Z_da663bf42e4a.jsonl.gz",
+      "sha256": "da663bf42e4a176882405568623b1288ea0d77417db420da51fcfd652e2dc4f3"
     },
     "osm_brussels": {
       "cross_source_duplicates": 0,
       "error": "",
       "last_changed": "2026-08-14T23:57:53+00:00",
       "last_fetched": "2026-12-24T18:10:36+00:00",
-      "last_seen": "2026-12-24T22:41:08+00:00",
+      "last_seen": "2026-12-24T23:23:45+00:00",
       "materialized": 0,
       "osm_unique_after_hub_dedupe": 0,
       "persisted_snapshot": "data/gws/source/osm_brussels_20260814T235753Z_e3b0c44298fc.jsonl.gz",
@@ -25,7 +25,7 @@
       "error": "IOException: IO Error: No files found that match the pattern \"s3://overturemaps-us-west-2/release/2026-06-17.0/theme=places/type=place/*\"\n\nLINE 6:       FROM read_parquet('s3://overturemaps-us-west-2/release/2026-06...\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
       "last_changed": "2026-08-17T07:46:28+00:00",
       "last_fetched": "2026-08-17T13:46:22+00:00",
-      "last_seen": "2026-12-24T22:41:08+00:00",
+      "last_seen": "2026-12-24T23:23:45+00:00",
       "materialized": 0,
       "overture_unique_after_cross_dedupe": 0,
       "persisted_snapshot": "data/gws/source/overture_direct_20260817T074627Z_7504aeb34f05.jsonl.gz",
