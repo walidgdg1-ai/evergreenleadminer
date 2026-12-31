@@ -3,29 +3,29 @@
   "sources": {
     "hub_brussels": {
       "api_total": 6880,
-      "last_changed": "2026-12-31T12:04:17+00:00",
-      "last_seen": "2026-12-31T12:50:38+00:00",
+      "last_changed": "2026-12-31T18:23:07+00:00",
+      "last_seen": "2026-12-31T18:23:07+00:00",
       "materialized": 6880,
-      "persisted_snapshot": "data/gws/source/hub_brussels_20261231T120417Z_3155192b9a94.jsonl.gz",
-      "sha256": "3155192b9a945651cca26be75de7328500dad544c5c664ebdf19ca0ae7e1de01"
+      "persisted_snapshot": "data/gws/source/hub_brussels_20261231T182307Z_02e96b0dc1b7.jsonl.gz",
+      "sha256": "02e96b0dc1b71a5a966f7ccf9f5ecc23f322817095320bdb0879b01acc7f9ee0"
     },
     "osm_brussels": {
       "cross_source_duplicates": 0,
       "error": "",
       "last_changed": "2026-08-14T23:57:53+00:00",
-      "last_fetched": "2026-12-31T10:04:20+00:00",
-      "last_seen": "2026-12-31T12:50:38+00:00",
+      "last_fetched": "2026-12-31T18:03:16+00:00",
+      "last_seen": "2026-12-31T18:23:07+00:00",
       "materialized": 0,
       "osm_unique_after_hub_dedupe": 0,
       "persisted_snapshot": "data/gws/source/osm_brussels_20260814T235753Z_e3b0c44298fc.jsonl.gz",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "status": "cache"
+      "status": "fresh"
     },
     "overture_direct": {
       "error": "IOException: IO Error: No files found that match the pattern \"s3://overturemaps-us-west-2/release/2026-06-17.0/theme=places/type=place/*\"\n\nLINE 6:       FROM read_parquet('s3://overturemaps-us-west-2/release/2026-06...\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
       "last_changed": "2026-08-17T07:46:28+00:00",
       "last_fetched": "2026-08-17T13:46:22+00:00",
-      "last_seen": "2026-12-31T12:50:38+00:00",
+      "last_seen": "2026-12-31T18:23:07+00:00",
       "materialized": 0,
       "overture_unique_after_cross_dedupe": 0,
       "persisted_snapshot": "data/gws/source/overture_direct_20260817T074627Z_7504aeb34f05.jsonl.gz",
